@@ -19,7 +19,7 @@
 ## 🎯 프로젝트 소개
 
 - **개발 목표**: 게시판의 핵심 기능(CRUD)을 안정적으로 구현하고, 사용자 편의성 및 보안을 고려한 확장 기능을 적용하여 실무형 웹 개발 역량 강화
-- **배포 URL**: `https://bulletinboard-website.vercel.app/`
+- **배포 URL**: `https://bulletinboard-website.vercel.app`
 
 ---
 
