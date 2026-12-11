@@ -65,9 +65,9 @@
 ## 🛠 기술 스택
 
 - **Frontend**: HTML5, CSS3 (Tailwind CSS, 인라인 스타일 보정), Vanilla JavaScript (ES6+, Fetch API)
-- **Backend**: Node.js Serverless Functions (`api/*.js`)
+- **Backend & Hosting**: Node.js Serverless Functions (`api/*.js`), Vercel
 - **Database**: MongoDB (NoSQL Document DB)
-- **Deployment & CI/CD**: Git, GitHub Actions, GitHub Pages
+- **Deployment & CI/CD**: Git, GitHub Actions, GitHub Pages, Vercel
 
 ---
 
